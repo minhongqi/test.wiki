@@ -1,3 +1,4 @@
+* git config -l 查看信息
 * git init // 初始化仓库
 * git status // 查看仓库的状态
 * git add [dir/file] // 向暂存区中添加文件

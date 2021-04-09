@@ -1,1 +1,1 @@
-1. git pull origin master 把master分支中的文件pull到本地
+1. git pull origin main 把main分支中的文件pull到本地
